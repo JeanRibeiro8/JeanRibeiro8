@@ -1,48 +1,35 @@
+
 # 👋 Olá, eu sou Jean Ribeiro
 
-### 💻 Desenvolvedor Full Stack Júnior
+### 🐍 Desenvolvedor Backend Python Júnior
 
-🇧🇷 Lorena, São Paulo, Brasil · 🎯 Em busca de oportunidades profissionais no Brasil
+🇧🇷 Lorena, São Paulo, Brasil · 🎯 Em busca da primeira oportunidade profissional em desenvolvimento de software.
 
-Sou Desenvolvedor Full Stack Júnior, com formação técnica em Computação para Internet e foco no desenvolvimento de aplicações web modernas.
+Sou Técnico em Computação para Internet e tenho foco no desenvolvimento Backend com **Python, FastAPI e PostgreSQL**.
 
-Tenho uma base sólida em desenvolvimento frontend com **React, TypeScript e JavaScript**, além de experiência prática na construção de interfaces responsivas, componentes reutilizáveis e integração com APIs REST.
+Tenho experiência prática em projetos pessoais envolvendo desenvolvimento de APIs REST, operações CRUD, autenticação, validação de dados, integração com bancos de dados e testes automatizados.
 
-Também desenvolvo minhas habilidades em backend com **Python, FastAPI e PostgreSQL**, criando APIs REST com funcionalidades de autenticação, gerenciamento de dados e validação.
+Também possuo conhecimentos em desenvolvimento Front-end com **React, TypeScript e JavaScript**, o que me permite compreender a integração entre interfaces e serviços Backend.
+
+Meu objetivo é desenvolver soluções bem estruturadas, seguras e eficientes, aprimorando continuamente meus conhecimentos em arquitetura de APIs, bancos de dados e qualidade de software.
 
 ---
 
 ## 🚀 Sobre Mim
 
-- 💻 Foco em Desenvolvimento Full Stack e Web.
+- 🐍 Foco em desenvolvimento Backend com Python.
+- ⚙️ Desenvolvimento de APIs REST utilizando FastAPI.
+- 🗄️ Experiência prática com PostgreSQL e SQL.
+- 🔐 Implementação de autenticação, autorização e validação de dados.
+- 🧪 Testes automatizados com Pytest.
+- 🐳 Conhecimentos em Docker e Docker Compose.
+- ⚛️ Conhecimentos complementares em React, TypeScript e JavaScript.
 - 🎓 Técnico em Computação para Internet.
-- ⚛️ Desenvolvimento frontend com React, TypeScript e JavaScript.
-- 🐍 Desenvolvimento backend com Python e FastAPI.
-- 🗄️ Experiência prática com PostgreSQL e APIs REST.
-- 🔧 Desenvolvimento de projetos pessoais para aprimorar minhas habilidades.
-- 🇧🇷 Em busca da primeira oportunidade profissional no mercado brasileiro.
+- 🇧🇷 Em busca da primeira oportunidade profissional na área de desenvolvimento de software.
 
 ---
 
-## 🛠️ Tecnologias
-
-### Frontend
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap" />
-</div>
+## 🛠️ Tecnologias e Ferramentas
 
 ### Backend
 
@@ -54,28 +41,75 @@ Também desenvolvo minhas habilidades em backend com **Python, FastAPI e Postgre
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
 </div>
 
-### Ferramentas e Práticas
+- Python
+- FastAPI
+- APIs REST
+- Pydantic
+- Autenticação e autorização com JWT
+- Operações CRUD
+- Validação e tratamento de dados
+- Integração com bancos de dados relacionais
+
+### Banco de Dados
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" />
+</div>
+
+- PostgreSQL
+- SQL
+- Modelagem relacional
+- Consultas e operações CRUD
+
+### Testes, Ferramentas e Práticas
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="40" alt="Pytest" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
+  <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
 </div>
 
-- Git e GitHub
-- Docker e Docker Compose
+- Pytest e testes de APIs REST
 - Swagger UI / OpenAPI
-- Pytest
-- Testes de APIs REST
+- Docker e Docker Compose
+- Git e GitHub
 - Documentação técnica
+- Tratamento de erros e validação
+
+### Frontend — Conhecimentos Complementares
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
+</div>
+
+- React
+- TypeScript
+- JavaScript
+- HTML5 e CSS3
+- Tailwind CSS
+- Bootstrap
 
 ### 📚 Em Desenvolvimento
 
-- SQLAlchemy e integração com bancos de dados em Python.
-- Arquitetura backend e organização de APIs.
-- Testes automatizados e segurança de aplicações.
+- SQLAlchemy e Alembic.
+- Arquitetura e organização de aplicações Backend.
+- Aprimoramento de testes automatizados.
+- Segurança e boas práticas no desenvolvimento de APIs.
+- Processamento de dados e automação com Python.
 
 ---
 
@@ -89,13 +123,13 @@ Conheça meus projetos e acompanhe meu trabalho:
   </a>
 </p>
 
- <img src="./picture-website.png" width="850" alt="Captura de tela do portfólio de Jean Ribeiro" />
+<img src="./picture-website.png" width="850" alt="Captura de tela do portfólio de Jean Ribeiro" />
 
 ---
 
 # 🚀 Projetos em Destaque
 
-Projetos pessoais que demonstram minha experiência prática com desenvolvimento frontend, gerenciamento de estado, análise de código e construção de aplicações web.
+Projetos pessoais desenvolvidos para aprimorar minhas habilidades em programação, desenvolvimento de aplicações web, integração de APIs e construção de interfaces.
 
 ## 🏢 OpsHub — Dashboard de Gestão Empresarial
 
@@ -125,7 +159,7 @@ Dashboard voltado à apresentação de indicadores e informações relacionadas 
 
 **Tecnologias:** React · TypeScript · Vite · APIs REST
 
-Aplicação frontend para pesquisa e visualização de oportunidades de emprego.
+Aplicação para pesquisa e visualização de oportunidades de emprego.
 
 - Pesquisa de vagas e filtros.
 - Paginação de resultados.
@@ -154,7 +188,7 @@ Aplicação de carrinho de compras desenvolvida para praticar gerenciamento de e
 
 Ferramenta para análise estática de código JavaScript e TypeScript, com foco na identificação de problemas e apresentação de métricas.
 
-- Análise de código utilizando a Abstract Syntax Tree (AST).
+- Análise de código utilizando Abstract Syntax Tree (AST).
 - Identificação de problemas e classificação por severidade.
 - Métricas de código e complexidade ciclomática.
 - Sugestões para auxiliar na melhoria da qualidade do código.
@@ -167,11 +201,11 @@ Ferramenta para análise estática de código JavaScript e TypeScript, com foco 
 
 ## 🎯 Objetivos Profissionais
 
-Atualmente, busco minha primeira oportunidade profissional na área de desenvolvimento de software, com foco em **Desenvolvimento Full Stack**.
+Busco minha primeira oportunidade profissional em desenvolvimento de software, com foco em **Backend Python**.
 
-Meu objetivo é participar de projetos reais, colaborar com equipes de desenvolvimento e continuar aprimorando minhas habilidades em tecnologias frontend e backend.
+Tenho interesse em trabalhar com desenvolvimento de APIs, integração de sistemas, bancos de dados, automação e construção de soluções Backend.
 
-Tenho interesse em oportunidades no mercado brasileiro, especialmente em posições que envolvam **React, TypeScript, JavaScript, Python e FastAPI**.
+Estou aberto a oportunidades de estágio e posições júnior que me permitam colaborar com equipes de desenvolvimento, adquirir experiência profissional e evoluir tecnicamente.
 
 ---
 
